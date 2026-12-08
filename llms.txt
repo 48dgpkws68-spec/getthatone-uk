@@ -52,7 +52,7 @@ getthatone is run by Nick van Straaten, an independent publisher based in the Ne
 - [Best 75-inch TV under £1000: the top 10 of 2026](https://getthatone.co.uk/best/best-75-inch-tv-under-1000.html): #1 TCL 75T8C-UK
 - [Best 32-inch TV under £200: the top 10 of 2026](https://getthatone.co.uk/best/best-32-inch-tv-under-200.html): #1 Hisense 32E5QTUK
 - [Best 24-inch TV under £150 in 2026: the top 10 for a small bedroom or kitchen](https://getthatone.co.uk/best/best-24-inch-tv-under-150.html): #1 Cello C24RKH
-- [Best OLED TV under £1000 in 2026: the top 10](https://getthatone.co.uk/best/best-oled-tv-under-1000.html): #1 LG B5 OLED55B56LA
+- [Best OLED TV under £1000 in 2026: the top 10](https://getthatone.co.uk/best/best-oled-tv-under-1000.html): #1 Samsung S90F QE55S90FAEXXU
 - [Best 65-inch TV under £600: the top 10 of 2026](https://getthatone.co.uk/best/best-65-inch-tv-under-600.html): #1 TCL 65T8C-UK
 - [Best 40-inch TV under £250: the top 10 of 2026](https://getthatone.co.uk/best/best-40-inch-tv-under-250.html): #1 Hisense 40E5QTUK
 
@@ -101,7 +101,7 @@ getthatone is run by Nick van Straaten, an independent publisher based in the Ne
 ## Computers
 
 - [Best laptop under £500: the top 10 of 2026](https://getthatone.co.uk/best/best-laptop-under-500.html): #1 Dell 15 DC15250 (Core i5-1334U, 16 GB, 512 GB)
-- [Best laptop under £300 2026: the top 10](https://getthatone.co.uk/best/best-laptop-under-300.html): #1 ASUS Vivobook Go 15 E1504FA (Ryzen 3 7320U, 512 GB)
+- [Best laptop under £300 2026: the top 10](https://getthatone.co.uk/best/best-laptop-under-300.html): #1 Acer Aspire 3 A315-24P (Ryzen 3 7320U, 8 GB, 256 GB)
 - [Best laptop for university students under £700 2026: the top 10](https://getthatone.co.uk/best/best-laptop-for-students-under-700.html): #1 Dell 15 DC15250 (Core i5-1334U, 16 GB, 512 GB)
 
 ## Gaming
