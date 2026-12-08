@@ -103,11 +103,22 @@ getthatone is run by Nick van Straaten, an independent publisher based in the Ne
 - [Best laptop under £500: the top 10 of 2026](https://getthatone.co.uk/best/best-laptop-under-500.html): #1 Dell 15 DC15250 (Core i5-1334U, 16 GB, 512 GB)
 - [Best laptop under £300 2026: the top 10](https://getthatone.co.uk/best/best-laptop-under-300.html): #1 Acer Aspire 3 A315-24P (Ryzen 3 7320U, 8 GB, 256 GB)
 - [Best laptop for university students under £700 2026: the top 10](https://getthatone.co.uk/best/best-laptop-for-students-under-700.html): #1 Dell 15 DC15250 (Core i5-1334U, 16 GB, 512 GB)
+- [Best laptop under £400: the top 10 of 2026](https://getthatone.co.uk/best/best-laptop-under-400.html): #1 ASUS Vivobook 15 E1504FA (Ryzen 5 7520U, 16 GB, 512 GB)
+- [Best laptop under £600: the top 10 of 2026](https://getthatone.co.uk/best/best-laptop-under-600.html): #1 Dell 15 DC15250 (Core i5-1334U, 16 GB, 512 GB)
+- [Best laptop under £800: the top 10 of 2026](https://getthatone.co.uk/best/best-laptop-under-800.html): #1 ASUS Zenbook 14 OLED UX3405CA (Core Ultra 5 225H, 16 GB, 512 GB)
+- [Best 17 inch laptop under £700 2026: the top 10](https://getthatone.co.uk/best/best-17-inch-laptop-under-700.html): #1 Acer Aspire 17 A17-51M (Core 5 120U, 16 GB LPDDR5)
+- [Best laptop for video editing under £1,000 2026: the top 10](https://getthatone.co.uk/best/best-laptop-for-video-editing-under-1000.html): #1 Lenovo LOQ 15IRX10 (RTX 5050, 24 GB, 1 TB)
+
+## Phones and tablets
+
+- [Best tablet under £300 2026: the top 10](https://getthatone.co.uk/best/best-tablet-under-300.html): #1 Apple iPad 11-inch (A16, 128 GB, Wi-Fi)
 
 ## Gaming
 
 - [Best gaming laptop under £1,000: the top 10 of 2026](https://getthatone.co.uk/best/best-gaming-laptop-under-1000.html): #1 Lenovo LOQ 15IRX10 (RTX 5050, 24 GB, 1 TB)
 - [Best gaming laptop under £700: the top 10 of 2026](https://getthatone.co.uk/best/best-gaming-laptop-under-700.html): #1 Dell G15 5530 (RTX 4050, i5-13450HX)
+- [Best gaming laptop under £1,500: the top 10 of 2026](https://getthatone.co.uk/best/best-gaming-laptop-under-1500.html): #1 Lenovo LOQ 15IRX10 (RTX 5060, i7-13650HX, 32 GB, 1 TB)
+- [Best gaming headset under £100 2026: the top 10](https://getthatone.co.uk/best/best-gaming-headset-under-100.html): #1 Turtle Beach Stealth 600 Gen 3 (PS5 & PC)
 
 ## Health
 
