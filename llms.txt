@@ -115,10 +115,16 @@ getthatone is run by Nick van Straaten, an independent publisher based in the Ne
 - [Best laptop under £700 2026: the top 10](https://getthatone.co.uk/best/best-laptop-under-700.html): #1 Acer Aspire 14 AI (Core Ultra 5 226V, 16 GB)
 - [Best laptop for students under £500 2026: the top 10](https://getthatone.co.uk/best/best-laptop-for-students-under-500.html): #1 Dell 15 DC15250 (Core i5-1334U, 16 GB, 512 GB)
 - [Best 24 inch monitor under £150 2026: the top 10 for home office](https://getthatone.co.uk/best/best-24-inch-monitor-under-150.html): #1 BenQ GW2486TC 24 inch USB-C monitor
+- [Best laptop under £1,200 2026: the top 10](https://getthatone.co.uk/best/best-laptop-under-1200.html): #1 Apple MacBook Air 13 inch M4 (2025, 16 GB, 512 GB)
+- [Best 14 inch laptop under £600 2026: the top 10](https://getthatone.co.uk/best/best-14-inch-laptop-under-600.html): #1 Lenovo IdeaPad Slim 3 14IRH10 (Core i5-13420H, 16 GB, 512 GB)
+- [Best laptop for programming under £1000 2026: the top 10](https://getthatone.co.uk/best/best-laptop-for-programming-under-1000.html): #1 ASUS Zenbook 14 OLED UX3405CA (Core Ultra 5 225H, 16 GB, 512 GB)
+- [Best 16 inch laptop under £800 2026: the top 10](https://getthatone.co.uk/best/best-16-inch-laptop-under-800.html): #1 Dell 16 DC16250 (Core 7 150U, 16 GB, 1 TB)
+- [Best 4K monitor under £300 2026: the top 10 for work and gaming](https://getthatone.co.uk/best/best-4k-monitor-under-300.html): #1 Dell 27 Plus S2725QS 4K 120 Hz monitor
 
 ## Phones and tablets
 
 - [Best tablet under £300 2026: the top 10](https://getthatone.co.uk/best/best-tablet-under-300.html): #1 Apple iPad 11-inch (A16, 128 GB, Wi-Fi)
+- [Best tablet under £200 2026: the top 10](https://getthatone.co.uk/best/best-tablet-under-200.html): #1 Samsung Galaxy Tab A11+ (6 GB, 128 GB, Wi-Fi)
 
 ## Gaming
 
@@ -131,6 +137,8 @@ getthatone is run by Nick van Straaten, an independent publisher based in the Ne
 - [Best gaming keyboard under £100 2026: the top 10](https://getthatone.co.uk/best/best-gaming-keyboard-under-100.html): #1 AULA F75 wireless mechanical keyboard
 - [Best 27 inch gaming monitor under £300: the top 10 of 2026](https://getthatone.co.uk/best/best-27-inch-gaming-monitor-under-300.html): #1 AOC Q27G4XF
 - [Best gaming laptop under £1,200 2026: the top 10](https://getthatone.co.uk/best/best-gaming-laptop-under-1200.html): #1 Acer Nitro V 15 ANV15-52 (RTX 5060, i7-13620H, 1 TB)
+- [Best gaming laptop under £800 2026: the top 10](https://getthatone.co.uk/best/best-gaming-laptop-under-800.html): #1 Acer Nitro V 15 ANV15-52 (RTX 5050, Core i7)
+- [Best mechanical keyboard under £50 2026: the top 10 for gaming and typing](https://getthatone.co.uk/best/best-mechanical-keyboard-under-50.html): #1 AJAZZ AK820 75% gasket mechanical keyboard with knob
 
 ## Health
 
