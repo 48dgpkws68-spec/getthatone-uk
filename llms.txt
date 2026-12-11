@@ -43,7 +43,7 @@ getthatone is run by Nick van Straaten, an independent publisher based in the Ne
 - [The 10 best 55 inch TVs of 2026](https://getthatone.co.uk/best/best-55-inch-tv.html): #1 LG C6 OLED55C65LA
 - [The 10 best wireless earbuds of 2026](https://getthatone.co.uk/best/best-wireless-earbuds.html): #1 Sony WF-1000XM6
 - [The 10 best TVs under £500 of 2026](https://getthatone.co.uk/best/best-tv-under-500.html): #1 LG 55QNED80A6A
-- [The 10 best OLED TVs of 2026](https://getthatone.co.uk/best/best-oled-tv.html): #1 LG C5 OLED55C54LA
+- [The 10 best OLED TVs of 2026](https://getthatone.co.uk/best/best-oled-tv.html): #1 LG C6 OLED55C65LA
 - [The 10 best TVs under £300 of 2026](https://getthatone.co.uk/best/best-tv-under-300.html): #1 TCL 55V6D-UK
 - [Best 55-inch TV under £500: the top 10 of 2026](https://getthatone.co.uk/best/best-55-inch-tv-under-500.html): #1 TCL 55C6K-UK
 - [Best 65-inch TV under £1000: the top 10 of 2026](https://getthatone.co.uk/best/best-65-inch-tv-under-1000.html): #1 Hisense 65U7QTUK
@@ -126,14 +126,14 @@ getthatone is run by Nick van Straaten, an independent publisher based in the Ne
 - [Best 15 inch laptop under £500 2026: the top 10](https://getthatone.co.uk/best/best-15-inch-laptop-under-500.html): #1 Dell 15 (Core i5-1334U, 8 GB, 512 GB)
 - [Best laptop for gaming under £600 (2026)](https://getthatone.co.uk/best/best-gaming-laptop-under-600.html): #1 ASUS Vivobook 16 X1652XA (Ryzen 7 7840HS, 8 GB)
 - [Best laptop for photo editing under £800 2026: the top 10](https://getthatone.co.uk/best/best-laptop-for-photo-editing-under-800.html): #1 ASUS Zenbook 14 OLED UX3405CA (Core Ultra 5 225H, 16 GB, 512 GB)
-- [Best laptop with 16GB RAM under £600 2026: the top 10](https://getthatone.co.uk/best/best-laptop-with-16gb-ram-under-600.html): #1 Lenovo IdeaPad Slim 3 14IRH10 (Core i5-13420H, 16 GB, 512 GB)
+- [Best laptop with 16GB RAM under £600 2026: the top 5](https://getthatone.co.uk/best/best-laptop-with-16gb-ram-under-600.html): #1 HP 15-fc0007sa (Ryzen 7, 16 GB, 512 GB)
 - [Best 27 inch monitor under £200 2026: the top 10](https://getthatone.co.uk/best/best-27-inch-monitor-under-200.html): #1 AOC Q27B3CF2 27 inch QHD USB-C monitor
 - [Best portable monitor under £200 2026: the top 10](https://getthatone.co.uk/best/best-portable-monitor-under-200.html): #1 ASUS ZenScreen MB166CR
 
 ## Phones and tablets
 
 - [Best tablet under £300 2026: the top 10](https://getthatone.co.uk/best/best-tablet-under-300.html): #1 Apple iPad 11-inch (A16, 128 GB, Wi-Fi)
-- [Best tablet under £200 2026: the top 10](https://getthatone.co.uk/best/best-tablet-under-200.html): #1 Samsung Galaxy Tab A11+ (6 GB, 128 GB, Wi-Fi)
+- [Best tablet under £200 2026: the top 10](https://getthatone.co.uk/best/best-tablet-under-200.html): #1 Lenovo Idea Tab (4 GB, 128 GB, with Tab Pen)
 
 ## Gaming
 
