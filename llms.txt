@@ -120,7 +120,7 @@ getthatone is run by Nick van Straaten, an independent publisher based in the Ne
 - [Best laptop under £1,200 2026: the top 10](https://getthatone.co.uk/best/best-laptop-under-1200.html): #1 Apple MacBook Air 13 inch M4 (2025, 16 GB, 512 GB)
 - [Best 14 inch laptop under £600 2026: the top 10](https://getthatone.co.uk/best/best-14-inch-laptop-under-600.html): #1 Lenovo IdeaPad Slim 3 14IRH10 (Core i5-13420H, 16 GB, 512 GB)
 - [Best laptop for programming under £1000 2026: the top 10](https://getthatone.co.uk/best/best-laptop-for-programming-under-1000.html): #1 ASUS Zenbook 14 OLED UX3405CA (Core Ultra 5 225H, 16 GB, 512 GB)
-- [Best 16 inch laptop under £800 2026: the top 10](https://getthatone.co.uk/best/best-16-inch-laptop-under-800.html): #1 Dell 16 DC16250 (Core 7 150U, 16 GB, 1 TB)
+- [Best 16 inch laptop under £800 2026: the top 10](https://getthatone.co.uk/best/best-16-inch-laptop-under-800.html): #1 Dell 16 DC16255 (Ryzen 7 250, 16 GB, 1 TB)
 - [Best 4K monitor under £300 2026: the top 10 for work and gaming](https://getthatone.co.uk/best/best-4k-monitor-under-300.html): #1 Dell 27 Plus S2725QS 4K 120 Hz monitor
 - [Best laptop under £1,500 2026: the top 10](https://getthatone.co.uk/best/best-laptop-under-1500.html): #1 Apple MacBook Air 15 inch M4 (2025, 16 GB, 512 GB)
 - [Best 15 inch laptop under £500 2026: the top 10](https://getthatone.co.uk/best/best-15-inch-laptop-under-500.html): #1 Dell 15 (Core i5-1334U, 8 GB, 512 GB)
@@ -137,7 +137,7 @@ getthatone is run by Nick van Straaten, an independent publisher based in the Ne
 
 ## Gaming
 
-- [Best gaming laptop under £1,000: the top 10 of 2026](https://getthatone.co.uk/best/best-gaming-laptop-under-1000.html): #1 ASUS TUF Gaming F16 FX607VU (RTX 4050, Core 5 210H)
+- [Best gaming laptop under £1,000: the top 5 of 2026](https://getthatone.co.uk/best/best-gaming-laptop-under-1000.html): #1 ASUS TUF Gaming F16 FX607VU (RTX 4050, Core 5 210H)
 - [Best laptop for gaming under £700 (2026)](https://getthatone.co.uk/best/best-gaming-laptop-under-700.html): #1 Dell 16 DC16255 (Ryzen 7 250, 16 GB, 1 TB)
 - [Best gaming laptop under £1,500: the top 10 of 2026](https://getthatone.co.uk/best/best-gaming-laptop-under-1500.html): #1 Acer Nitro V 16 ANV16-61 (RTX 5070, Ryzen 9, 16 GB, 512 GB)
 - [Best gaming headset under £100 2026: the top 10](https://getthatone.co.uk/best/best-gaming-headset-under-100.html): #1 Turtle Beach Stealth 600 Gen 3 (PS5 & PC)
@@ -145,7 +145,7 @@ getthatone is run by Nick van Straaten, an independent publisher based in the Ne
 - [Best gaming laptop under £2,000: the top 10 of 2026](https://getthatone.co.uk/best/best-gaming-laptop-under-2000.html): #1 ASUS TUF Gaming A16 FA608PP (RTX 5070, Ryzen 9 8940HX)
 - [Best gaming keyboard under £100 2026: the top 10](https://getthatone.co.uk/best/best-gaming-keyboard-under-100.html): #1 AULA F75 wireless mechanical keyboard
 - [Best 27 inch gaming monitor under £300: the top 10 of 2026](https://getthatone.co.uk/best/best-27-inch-gaming-monitor-under-300.html): #1 AOC Q27G4XF
-- [Best gaming laptop under £1,200 2026: the top 10](https://getthatone.co.uk/best/best-gaming-laptop-under-1200.html): #1 Acer Nitro V 15 ANV15-52 (RTX 5060, i7-13620H, 1 TB)
+- [Best gaming laptop under £1,200 2026: the top 5](https://getthatone.co.uk/best/best-gaming-laptop-under-1200.html): #1 ASUS V16 V3607VH (RTX 5060, Core 7 240H)
 - [Best laptop for gaming under £800 (2026)](https://getthatone.co.uk/best/best-gaming-laptop-under-800.html): #1 Dell 16 DC16255 (Ryzen 7 250, 16 GB, 1 TB)
 - [Best mechanical keyboard under £50 2026: the top 10 for gaming and typing](https://getthatone.co.uk/best/best-mechanical-keyboard-under-50.html): #1 AJAZZ AK820 75% gasket mechanical keyboard with knob
 - [Best gaming monitor under £200 2026: the top 10](https://getthatone.co.uk/best/best-gaming-monitor-under-200.html): #1 AOC Q27G4XF
