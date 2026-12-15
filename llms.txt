@@ -155,7 +155,7 @@ getthatone is run by Nick van Straaten, an independent publisher based in the Ne
 - [Best laptop for students under £300 2026: the top 5](https://getthatone.co.uk/best/best-laptop-for-students-under-300.html): #1 ASUS Vivobook 16 M1652DA (Ryzen 5, 8 GB, 256 GB)
 - [Best laptop under £900: the top 10 of 2026](https://getthatone.co.uk/best/best-laptop-under-900.html): #1 ASUS Zenbook 14 OLED UX3405CA (Core Ultra 5 225H, 16 GB, 512 GB)
 - [Best MacBook Air alternative under £800: the top 10 of 2026](https://getthatone.co.uk/best/best-macbook-air-alternative-under-800.html): #1 Acer Swift Go 14 AI SFG14-64 (Ryzen AI 7 350, 16 GB, 1 TB, OLED)
-- [Best laptop for students under £600 2026: the top 10](https://getthatone.co.uk/best/best-laptop-for-students-under-600.html): #1 HP 15-fc0007sa (Ryzen 7, 16 GB, 512 GB)
+- [Best laptop for students under £600 2026: the top 10](https://getthatone.co.uk/best/best-laptop-for-students-under-600.html): #1 ASUS Vivobook 16 X1605VA (Core 5 120U, 16 GB, 512 GB)
 - [Best lightweight laptop under £700 2026: the top 10](https://getthatone.co.uk/best/best-lightweight-laptop-under-700.html): #1 ASUS Vivobook 14 S1407QA (Snapdragon X, 8 GB, 256 GB)
 - [Best laptop for business under £800: the top 10 of 2026](https://getthatone.co.uk/best/best-laptop-for-business-under-800.html): #1 HP 250 G10 (Core i5-1334U, 16 GB, 512 GB, Windows 11 Pro)
 
