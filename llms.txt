@@ -48,20 +48,20 @@ getthatone is run by Nick van Straaten, an independent publisher based in the Ne
 
 ## Electronics
 
-- [The 10 best 55 inch TVs of 2026](https://getthatone.co.uk/best/best-55-inch-tv.html): #1 LG C6 OLED55C65LA
+- [The 10 best 55 inch TVs of 2026](https://getthatone.co.uk/best/best-55-inch-tv.html): #1 LG C5 OLED55C54LA
 - [The 10 best wireless earbuds of 2026](https://getthatone.co.uk/best/best-wireless-earbuds.html): #1 Sony WF-1000XM6
-- [The 10 best TVs under £500 of 2026](https://getthatone.co.uk/best/best-tv-under-500.html): #1 Hisense 55E7STUK
-- [The 10 best OLED TVs of 2026](https://getthatone.co.uk/best/best-oled-tv.html): #1 LG C6 OLED55C65LA
+- [The 10 best TVs under £500 of 2026](https://getthatone.co.uk/best/best-tv-under-500.html): #1 LG 55QNED80A6A
+- [The 10 best OLED TVs of 2026](https://getthatone.co.uk/best/best-oled-tv.html): #1 LG C5 OLED55C54LA
 - [The 10 best TVs under £300 of 2026](https://getthatone.co.uk/best/best-tv-under-300.html): #1 TCL 55V6D-UK
 - [Best 55-inch TV under £500: the top 10 of 2026](https://getthatone.co.uk/best/best-55-inch-tv-under-500.html): #1 Hisense 55E7STUK
-- [Best 65-inch TV under £1000: the top 10 of 2026](https://getthatone.co.uk/best/best-65-inch-tv-under-1000.html): #1 TCL 65C6K-UK
+- [Best 65-inch TV under £1000: the top 10 of 2026](https://getthatone.co.uk/best/best-65-inch-tv-under-1000.html): #1 Hisense 65U7QTUK
 - [Best 50-inch TV under £400: the top 10 of 2026](https://getthatone.co.uk/best/best-50-inch-tv-under-400.html): #1 Hisense 50E7STUK
-- [Best 43-inch TV under £300: the top 5 in stock (2026)](https://getthatone.co.uk/best/best-43-inch-tv-under-300.html): #1 TCL 43T6C-UK
+- [Best 43-inch TV under £300: the top 10 of 2026](https://getthatone.co.uk/best/best-43-inch-tv-under-300.html): #1 TCL 43T6C-UK
 - [Best 75-inch TV under £1000: the top 10 of 2026](https://getthatone.co.uk/best/best-75-inch-tv-under-1000.html): #1 TCL 75T8C-UK
-- [Best 32-inch TV under £200: the top 10 of 2026](https://getthatone.co.uk/best/best-32-inch-tv-under-200.html): #1 Xiaomi TV F Pro 32 (QLED, Fire TV)
+- [Best 32-inch TV under £200: the top 10 of 2026](https://getthatone.co.uk/best/best-32-inch-tv-under-200.html): #1 Hisense 32E5QTUK
 - [Best 24-inch TV under £150 in 2026: the top 10 for a small bedroom or kitchen](https://getthatone.co.uk/best/best-24-inch-tv-under-150.html): #1 Cello C24RKH
-- [Best OLED TV under £1000 in 2026: the top 5](https://getthatone.co.uk/best/best-oled-tv-under-1000.html): #1 Philips 55OLED761 Ambilight (55 inch)
-- [Best 65-inch TV under £600: the top 5 in stock (2026)](https://getthatone.co.uk/best/best-65-inch-tv-under-600.html): #1 TCL 65T6C-UK
+- [Best OLED TV under £1000 in 2026: the top 10](https://getthatone.co.uk/best/best-oled-tv-under-1000.html): #1 Samsung S90F QE55S90FAEXXU
+- [Best 65-inch TV under £600: the top 10 of 2026](https://getthatone.co.uk/best/best-65-inch-tv-under-600.html): #1 TCL 65T8C-UK
 - [Best 40-inch TV under £250: the top 10 of 2026](https://getthatone.co.uk/best/best-40-inch-tv-under-250.html): #1 TCL 40V5D-UK
 - [Best 50 inch TV under £350: the top 10 of 2026](https://getthatone.co.uk/best/best-50-inch-tv-under-350.html): #1 Hisense 50E7STUK
 - [Best 55-inch TV under £400: the top 10 of 2026](https://getthatone.co.uk/best/best-55-inch-tv-under-400.html): #1 Hisense 55E7STUK
@@ -132,7 +132,7 @@ getthatone is run by Nick van Straaten, an independent publisher based in the Ne
 - [The 10 best gifts for 8 year olds of 2026](https://getthatone.co.uk/best/best-gifts-for-8-year-olds.html): #1 Ravensburger GraviTrax Starter Set
 - [The 10 best toys for 5 year olds of 2026](https://getthatone.co.uk/best/best-toys-for-5-year-olds.html): #1 LEGO City Blue Monster Truck 60402
 - [The 10 best play kitchens for kids of 2026](https://getthatone.co.uk/best/best-play-kitchen.html): #1 KidKraft Red Vintage Kitchen 53173
-- [The 10 best tablets for kids of 2026](https://getthatone.co.uk/best/best-tablet-for-kids.html): #1 Amazon Kids Tablet 8 (newest gen, ages 3+)
+- [The 10 best tablets for kids of 2026](https://getthatone.co.uk/best/best-tablet-for-kids.html): #1 Amazon Fire HD 8 Kids (2024)
 - [Best video baby monitor under £100 2026: the top 10](https://getthatone.co.uk/best/best-baby-monitor-under-100.html): #1 HelloBaby HB6550 5 inch video baby monitor
 
 ## Tools and garden
@@ -141,30 +141,30 @@ getthatone is run by Nick van Straaten, an independent publisher based in the Ne
 
 ## Computers
 
-- [Best laptop under £500: the top 10 of 2026](https://getthatone.co.uk/best/best-laptop-under-500.html): #1 ASUS Vivobook S16 S1607QA (Snapdragon X Plus, 8 GB, 256 GB)
-- [Best laptop under £300 2026: the top 5 in stock](https://getthatone.co.uk/best/best-laptop-under-300.html): #1 ASUS Vivobook 16 M1652DA (Ryzen 5, 8 GB, 256 GB)
-- [Best laptop for university students under £700 2026: the top 10](https://getthatone.co.uk/best/best-laptop-for-students-under-700.html): #1 ASUS Vivobook 16 X1605VA (Core 5 120U, 16 GB, 512 GB)
-- [Best laptop under £400: the top 10 of 2026](https://getthatone.co.uk/best/best-laptop-under-400.html): #1 ASUS Vivobook S16 S1607QA (Snapdragon X Plus, 8 GB, 256 GB)
-- [Best laptop under £600: the top 10 of 2026](https://getthatone.co.uk/best/best-laptop-under-600.html): #1 ASUS Vivobook 16 X1605VA (Core 5 120U, 16 GB, 512 GB)
-- [Best laptop under £800: the top 10 of 2026](https://getthatone.co.uk/best/best-laptop-under-800.html): #1 Lenovo IdeaPad Slim 5 Gen 11 (Ryzen AI 7 445, 14 inch WUXGA)
+- [Best laptop under £500: the top 10 of 2026](https://getthatone.co.uk/best/best-laptop-under-500.html): #1 Dell 15 DC15250 (Core i5-1334U, 16 GB, 512 GB)
+- [Best laptop under £300 2026: the top 10](https://getthatone.co.uk/best/best-laptop-under-300.html): #1 Acer Aspire 3 A315-24P (Ryzen 3 7320U, 8 GB, 256 GB)
+- [Best laptop for university students under £700 2026: the top 10](https://getthatone.co.uk/best/best-laptop-for-students-under-700.html): #1 Dell 15 DC15250 (Core i5-1334U, 16 GB, 512 GB)
+- [Best laptop under £400: the top 10 of 2026](https://getthatone.co.uk/best/best-laptop-under-400.html): #1 ASUS Vivobook 15 E1504FA (Ryzen 5 7520U, 16 GB, 512 GB)
+- [Best laptop under £600: the top 10 of 2026](https://getthatone.co.uk/best/best-laptop-under-600.html): #1 Dell 15 DC15250 (Core i5-1334U, 16 GB, 512 GB)
+- [Best laptop under £800: the top 10 of 2026](https://getthatone.co.uk/best/best-laptop-under-800.html): #1 ASUS Zenbook 14 OLED UX3405CA (Core Ultra 5 225H, 16 GB, 512 GB)
 - [Best 17 inch laptop under £700 2026: the top 10](https://getthatone.co.uk/best/best-17-inch-laptop-under-700.html): #1 Acer Aspire 17 A17-51M (Core 5 120U, 16 GB LPDDR5)
-- [Best laptop for video editing under £1,000 2026: the top 10](https://getthatone.co.uk/best/best-laptop-for-video-editing-under-1000.html): #1 ASUS TUF Gaming F16 FX607VU (RTX 4050, Core 5 210H)
+- [Best laptop for video editing under £1,000 2026: the top 10](https://getthatone.co.uk/best/best-laptop-for-video-editing-under-1000.html): #1 Lenovo LOQ 15IRX10 (RTX 5050, 24 GB, 1 TB)
 - [Best Chromebook under £300 2026: the top 10](https://getthatone.co.uk/best/best-chromebook-under-300.html): #1 ASUS Chromebook Plus 14 CX1405CTA (Core 3 N355, 8 GB)
-- [Best laptop under £1,000: the top 5 in stock (2026)](https://getthatone.co.uk/best/best-laptop-under-1000.html): #1 ASUS Zenbook 14 OLED UX3405CA (Core Ultra 5 225H, 16 GB, 512 GB)
+- [Best laptop under £1,000: the top 10 of 2026](https://getthatone.co.uk/best/best-laptop-under-1000.html): #1 ASUS Zenbook 14 OLED UX3405CA (Core Ultra 5 225H, 16 GB, 512 GB)
 - [Best 2-in-1 laptop under £600 2026: the top 10](https://getthatone.co.uk/best/best-2-in-1-laptop-under-600.html): #1 Lenovo IdeaPad Flex 5i Chromebook Plus 14 (i3-1315U)
-- [Best laptop under £700 2026: the top 10](https://getthatone.co.uk/best/best-laptop-under-700.html): #1 Lenovo IdeaPad Slim 3 14IPH11 (Core Ultra 5 322)
-- [Best laptop for students under £500 2026: the top 10](https://getthatone.co.uk/best/best-laptop-for-students-under-500.html): #1 HP Pavilion SE 14-ep0021na (Core i7-1355U, 8 GB, 512 GB)
+- [Best laptop under £700 2026: the top 10](https://getthatone.co.uk/best/best-laptop-under-700.html): #1 Acer Aspire 14 AI (Core Ultra 5 226V, 16 GB)
+- [Best laptop for students under £500 2026: the top 10](https://getthatone.co.uk/best/best-laptop-for-students-under-500.html): #1 Dell 15 DC15250 (Core i5-1334U, 16 GB, 512 GB)
 - [Best 24 inch monitor under £150 2026: the top 10 for home office](https://getthatone.co.uk/best/best-24-inch-monitor-under-150.html): #1 BenQ GW2486TC 24 inch USB-C monitor
 - [Best laptop under £1,200 2026: the top 10](https://getthatone.co.uk/best/best-laptop-under-1200.html): #1 Apple MacBook Air 13 inch M4 (2025, 16 GB, 512 GB)
-- [Best 14 inch laptop under £600 2026: the top 10](https://getthatone.co.uk/best/best-14-inch-laptop-under-600.html): #1 Acer Aspire Go 14 (Core 5 120U, 16 GB, 256 GB)
+- [Best 14 inch laptop under £600 2026: the top 10](https://getthatone.co.uk/best/best-14-inch-laptop-under-600.html): #1 Lenovo IdeaPad Slim 3 14IRH10 (Core i5-13420H, 16 GB, 512 GB)
 - [Best laptop for programming under £1000 2026: the top 10](https://getthatone.co.uk/best/best-laptop-for-programming-under-1000.html): #1 ASUS Zenbook 14 OLED UX3405CA (Core Ultra 5 225H, 16 GB, 512 GB)
-- [Best 16 inch laptop under £800 2026: the top 10](https://getthatone.co.uk/best/best-16-inch-laptop-under-800.html): #1 Dell 16 DC16255 (Ryzen 7 250, 16 GB, 1 TB)
+- [Best 16 inch laptop under £800 2026: the top 10](https://getthatone.co.uk/best/best-16-inch-laptop-under-800.html): #1 Dell 16 DC16250 (Core 7 150U, 16 GB, 1 TB)
 - [Best 4K monitor under £300 2026: the top 10 for work and gaming](https://getthatone.co.uk/best/best-4k-monitor-under-300.html): #1 Dell 27 Plus S2725QS 4K 120 Hz monitor
 - [Best laptop under £1,500 2026: the top 10](https://getthatone.co.uk/best/best-laptop-under-1500.html): #1 Apple MacBook Air 15 inch M4 (2025, 16 GB, 512 GB)
-- [Best 15 inch laptop under £500 2026: the top 5 in stock](https://getthatone.co.uk/best/best-15-inch-laptop-under-500.html): #1 ASUS Vivobook 15 E1504FA (Ryzen 5 40, 8 GB, 512 GB)
-- [Best gaming laptop under £600: what to buy in 2026](https://getthatone.co.uk/best/best-gaming-laptop-under-600.html): #1 ASUS Vivobook 16 X1652XA (Ryzen 7 7840HS, 8 GB)
-- [Best laptop for photo editing under £800 2026: the top 10](https://getthatone.co.uk/best/best-laptop-for-photo-editing-under-800.html): #1 Acer Swift Go 14 AI SFG14-64 (Ryzen AI 7 350, 16 GB, 1 TB, OLED)
-- [Best laptop with 16GB RAM under £600 2026: the top 5](https://getthatone.co.uk/best/best-laptop-with-16gb-ram-under-600.html): #1 ASUS Vivobook 16 X1605VA (Core 5 120U, 16 GB, 512 GB)
+- [Best 15 inch laptop under £500 2026: the top 10](https://getthatone.co.uk/best/best-15-inch-laptop-under-500.html): #1 Dell 15 DC15250 (Core i5-1334U, 16 GB, 512 GB)
+- [Best gaming laptop under £600 2026: the top 10](https://getthatone.co.uk/best/best-gaming-laptop-under-600.html): #1 ASUS TUF Gaming A15 FA506NC (RTX 3050, Ryzen 5 7535HS)
+- [Best laptop for photo editing under £800 2026: the top 10](https://getthatone.co.uk/best/best-laptop-for-photo-editing-under-800.html): #1 ASUS Zenbook 14 OLED UX3405CA (Core Ultra 5 225H, 16 GB, 512 GB)
+- [Best laptop with 16GB RAM under £600 2026: the top 10](https://getthatone.co.uk/best/best-laptop-with-16gb-ram-under-600.html): #1 Lenovo IdeaPad Slim 3 14IRH10 (Core i5-13420H, 16 GB, 512 GB)
 - [Best 27 inch monitor under £200 2026: the top 10](https://getthatone.co.uk/best/best-27-inch-monitor-under-200.html): #1 AOC Q27B3CF2 27 inch QHD USB-C monitor
 - [Best portable monitor under £200 2026: the top 10](https://getthatone.co.uk/best/best-portable-monitor-under-200.html): #1 ASUS ZenScreen MB166CR
 - [Best gaming laptop under £500 (2026): the top 5](https://getthatone.co.uk/best/best-gaming-laptop-under-500.html): #1 ASUS Vivobook 16 X1652XA (Ryzen 7 7840HS, 8 GB)
@@ -179,21 +179,21 @@ getthatone is run by Nick van Straaten, an independent publisher based in the Ne
 ## Phones and tablets
 
 - [Best tablet under £300 2026: the top 10](https://getthatone.co.uk/best/best-tablet-under-300.html): #1 Apple iPad 11-inch (A16, 128 GB, Wi-Fi)
-- [Best tablet under £200 2026: the top 10](https://getthatone.co.uk/best/best-tablet-under-200.html): #1 Lenovo Idea Tab (4 GB, 128 GB, with Tab Pen)
+- [Best tablet under £200 2026: the top 10](https://getthatone.co.uk/best/best-tablet-under-200.html): #1 Samsung Galaxy Tab A11+ (6 GB, 128 GB, Wi-Fi)
 - [Best e-reader under £150: the top 10 of 2026](https://getthatone.co.uk/best/best-e-reader-under-150.html): #1 Kobo Clara BW
 
 ## Gaming
 
-- [Best gaming laptop under £1,000: the top 5 of 2026](https://getthatone.co.uk/best/best-gaming-laptop-under-1000.html): #1 ASUS TUF Gaming F16 FX607VU (RTX 4050, Core 5 210H)
-- [Best gaming laptop under £700: what to buy in 2026](https://getthatone.co.uk/best/best-gaming-laptop-under-700.html): #1 Dell 16 DC16255 (Ryzen 7 250, 16 GB, 1 TB)
-- [Best gaming laptop under £1,500: the top 10 of 2026](https://getthatone.co.uk/best/best-gaming-laptop-under-1500.html): #1 Acer Nitro V 16 ANV16-61 (RTX 5070, Ryzen 9, 16 GB, 512 GB)
+- [Best gaming laptop under £1,000: the top 10 of 2026](https://getthatone.co.uk/best/best-gaming-laptop-under-1000.html): #1 Lenovo LOQ 15IRX10 (RTX 5050, 24 GB, 1 TB)
+- [Best gaming laptop under £700: the top 10 of 2026](https://getthatone.co.uk/best/best-gaming-laptop-under-700.html): #1 Dell G15 5530 (RTX 4050, i5-13450HX)
+- [Best gaming laptop under £1,500: the top 10 of 2026](https://getthatone.co.uk/best/best-gaming-laptop-under-1500.html): #1 Lenovo LOQ 15IRX10 (RTX 5060, i7-13650HX, 32 GB, 1 TB)
 - [Best gaming headset under £100 2026: the top 10](https://getthatone.co.uk/best/best-gaming-headset-under-100.html): #1 Turtle Beach Stealth 600 Gen 3 (PS5 & PC)
 - [Best gaming mouse under £50 2026: the top 10](https://getthatone.co.uk/best/best-gaming-mouse-under-50.html): #1 Logitech G G305 Lightspeed wireless gaming mouse
-- [Best gaming laptop under £2,000: the top 10 of 2026](https://getthatone.co.uk/best/best-gaming-laptop-under-2000.html): #1 Acer Nitro V 16 ANV16-61 (RTX 5070, Ryzen 9, 16 GB, 512 GB)
+- [Best gaming laptop under £2,000: the top 10 of 2026](https://getthatone.co.uk/best/best-gaming-laptop-under-2000.html): #1 ASUS TUF Gaming A16 FA608PP (RTX 5070, Ryzen 9 8940HX)
 - [Best gaming keyboard under £100 2026: the top 10](https://getthatone.co.uk/best/best-gaming-keyboard-under-100.html): #1 AULA F75 wireless mechanical keyboard
 - [Best 27 inch gaming monitor under £300: the top 10 of 2026](https://getthatone.co.uk/best/best-27-inch-gaming-monitor-under-300.html): #1 AOC Q27G4XF
-- [Best gaming laptop under £1,200 2026: the top 5](https://getthatone.co.uk/best/best-gaming-laptop-under-1200.html): #1 ASUS V16 V3607VH (RTX 5060, Core 7 240H)
-- [Best gaming laptop under £800: what to buy in 2026](https://getthatone.co.uk/best/best-gaming-laptop-under-800.html): #1 Dell 16 DC16255 (Ryzen 7 250, 16 GB, 1 TB)
+- [Best gaming laptop under £1,200 2026: the top 10](https://getthatone.co.uk/best/best-gaming-laptop-under-1200.html): #1 Acer Nitro V 15 ANV15-52 (RTX 5060, i7-13620H, 1 TB)
+- [Best gaming laptop under £800 2026: the top 10](https://getthatone.co.uk/best/best-gaming-laptop-under-800.html): #1 Acer Nitro V 15 ANV15-52 (RTX 5050, Core i7)
 - [Best mechanical keyboard under £50 2026: the top 10 for gaming and typing](https://getthatone.co.uk/best/best-mechanical-keyboard-under-50.html): #1 AJAZZ AK820 75% gasket mechanical keyboard with knob
 - [Best gaming monitor under £200 2026: the top 10](https://getthatone.co.uk/best/best-gaming-monitor-under-200.html): #1 AOC Q27G4XF
 - [Best wireless gaming mouse under £100 2026: the top 10](https://getthatone.co.uk/best/best-wireless-gaming-mouse-under-100.html): #1 Logitech G G309 LIGHTSPEED wireless gaming mouse
