@@ -181,6 +181,11 @@ getthatone is run by Nick van Straaten, an independent publisher based in the Ne
 - [Best laptop for students under £600 2026: the top 10](https://getthatone.co.uk/best/best-laptop-for-students-under-600.html): #1 ASUS Vivobook 16 X1605VA (Core 5 120U, 16 GB, 512 GB)
 - [Best lightweight laptop under £700 2026: the top 10](https://getthatone.co.uk/best/best-lightweight-laptop-under-700.html): #1 ASUS Vivobook 14 S1407QA (Snapdragon X, 8 GB, 256 GB)
 - [Best laptop for business under £800: the top 10 of 2026](https://getthatone.co.uk/best/best-laptop-for-business-under-800.html): #1 HP 250 G10 (Core i5-1334U, 16 GB, 512 GB, Windows 11 Pro)
+- [Best laptop for AI 2026: the top 10](https://getthatone.co.uk/best/best-laptop-for-ai.html): #1 Microsoft Surface Laptop 7 15 inch (Snapdragon X Elite, 32 GB, 1 TB)
+- [Best laptop for running local LLMs 2026: the top 10](https://getthatone.co.uk/best/best-laptop-for-running-local-llms.html): #1 Apple MacBook Pro 14 inch M5 Pro (48 GB, 2026)
+- [Fastest laptop 2026: the top 10 you can buy in the UK](https://getthatone.co.uk/best/fastest-laptop.html): #1 Gigabyte AORUS MASTER 16 (RTX 5090, Ryzen 9 9955HX3D, 32 GB, 1 TB)
+- [Fastest desktop PC 2026: the top 10 you can buy in the UK](https://getthatone.co.uk/best/fastest-desktop-pc.html): #1 Overclockers UK Mach 6 (Ryzen 7 9800X3D, RTX 5080, 32 GB, 2 TB)
+- [Best laptop for Excel 2026: the top 10 for big spreadsheets](https://getthatone.co.uk/best/best-laptop-for-excel.html): #1 Lenovo ThinkPad E16 Gen 2 (Ryzen 7 7735U, 32 GB, 1 TB)
 
 ## Phones and tablets
 

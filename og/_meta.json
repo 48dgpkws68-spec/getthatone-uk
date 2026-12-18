@@ -100,9 +100,12 @@
 "best-heated-clothes-airer": "80821b2e",
 "best-heated-clothes-airer-under-70": "aa039b89",
 "best-heated-throw": "282f3b98",
+"best-laptop-for-ai": "aaa07e77",
 "best-laptop-for-business-under-800": "a148c47a",
+"best-laptop-for-excel": "f48bb278",
 "best-laptop-for-photo-editing-under-800": "918b6b0c",
 "best-laptop-for-programming-under-1000": "d68c50c2",
+"best-laptop-for-running-local-llms": "1a0c49d4",
 "best-laptop-for-students-under-300": "9ca4e18c",
 "best-laptop-for-students-under-400": "2adf6cbd",
 "best-laptop-for-students-under-500": "c929becd",
@@ -163,5 +166,7 @@
 "best-white-artificial-christmas-tree": "d3c30d33",
 "best-wireless-earbuds": "2ae9edde",
 "best-wireless-gaming-headset-under-150": "07fd0b01",
-"best-wireless-gaming-mouse-under-100": "0e63c2ac"
+"best-wireless-gaming-mouse-under-100": "0e63c2ac",
+"fastest-desktop-pc": "153264e8",
+"fastest-laptop": "cb23de0b"
 }
